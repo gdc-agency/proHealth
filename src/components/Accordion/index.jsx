@@ -8,7 +8,7 @@ function AccordionItem({ title, content, isOpen, onClick }) {
     if (accordionContentRef.current) {
       // Measure the content's height and set it dynamically
       setContentHeight(accordionContentRef.current.offsetHeight);
-    }
+    }  
   }, [isOpen]);
     
   const accordionClass = isOpen ? 'cs_accordian active' : 'cs_accordian';
