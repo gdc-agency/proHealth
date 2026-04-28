@@ -6,7 +6,7 @@ function AccordionItem({ title, content, isOpen, onClick }) {
 
   useEffect(() => {
     if (accordionContentRef.current) {
-      // Measure the content's height and set it dynamically
+      // Measure the content's height and setitdynamically
       setContentHeight(accordionContentRef.current.offsetHeight);
     }  
   }, [isOpen]);
