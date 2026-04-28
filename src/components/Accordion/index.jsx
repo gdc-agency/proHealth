@@ -10,7 +10,7 @@ function AccordionItem({ title, content, isOpen, onClick }) {
       setContentHeight(accordionContentRef.current.offsetHeight);
     }
   }, [isOpen]);
-
+    
   const accordionClass = isOpen ? 'cs_accordian active' : 'cs_accordian';
 
   return (

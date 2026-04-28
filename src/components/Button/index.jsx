@@ -8,7 +8,7 @@ export default function Button({ btnUrl, btnText, variant }) {
       <i>
         <img src="images/icons/arrow_white.svg" alt="Icon" />
         <img src="images/icons/arrow_white.svg" alt="Icon" />
-      </i>
+      </i>  
     </Link>
   );
 }
